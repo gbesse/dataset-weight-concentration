@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Mesurer la concentration des poids d’un jeu synthétique', 'en': 'Measure synthetic dataset weight concentration', 'es': 'Medir la concentración de pesos de un conjunto sintético'}

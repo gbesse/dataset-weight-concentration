@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataset-weight-concentration"
+version = "0.1.0a1"
+description = "FR: Mesurer la concentration des poids d’un jeu synthétique | EN: Measure synthetic dataset weight concentration | ES: Medir la concentración de pesos de un conjunto sintético"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+dataset-weight-concentration = "dataset_weight_concentration.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["dataset_weight_concentration*"]
